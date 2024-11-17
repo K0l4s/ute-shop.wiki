@@ -1,4 +1,4 @@
-``Welcome to the ute-shop wiki!
+### Welcome to the ute-shop wiki!
 # Table of contents
 ## I. Setup project
 ## II. What's UTE-Shop Project?
